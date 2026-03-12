@@ -1,0 +1,294 @@
+## Анатомия и поведение
+
+Компонент использует 3 уровня наложения,
+Background Level — это фон страницы.
+На First level слой всегда накладывается слой Second Level.
+Обратите внимание, в зависимости от токена фона могут меняться и параметры компонента.
+
+## First level
+
+Первый или внешний слой наложения. Используется в качестве основных смысловых блоков на странице.
+
+```jsx live
+<React.Fragment>
+    {React.createElement(() => {
+        const BACKGROUND_COLOR_MAP = {
+            'base-bg-alt': '#F3F4F5',
+            white: '#FFFFFF',
+        };
+        const [view, setView] = React.useState(BackgroundPlateView.Primary);
+        const [pageColor, setPageColor] = React.useState('base-bg-alt');
+        const [hover, setHover] = React.useState(false);
+        const [showSkeleton, setShowSkeleton] = React.useState(false);
+
+        const handleRadioChange = (_, { value }) => {
+            setView(value);
+        };
+
+        const handlePageBGChange = (_, { value }) => {
+            setPageColor(value);
+        };
+
+        const handleHoverChange = () => {
+            setHover((v) => !v);
+        };
+
+        const handleShowSkeletonChange = () => {
+            setShowSkeleton((v) => !v);
+        };
+
+        return (
+            <React.Fragment>
+                <div
+                    data-test-id='outer-main'
+                    style={{
+                        background: BACKGROUND_COLOR_MAP[pageColor],
+                        padding: 20,
+                        margin: '-20px',
+                        boxSizing: 'border-box',
+                        transition: 'background-color 0.5s ease',
+                    }}
+                >
+                    <BackgroundPlate
+                        view={view}
+                        hasHover={hover}
+                        backgroundColor={pageColor}
+                        className='background-plate-demo'
+                        showSkeleton={showSkeleton}
+                    >
+                        <div
+                            style={{
+                                padding: 32,
+                            }}
+                        >
+                            <div
+                                style={{
+                                    height: 96,
+                                    display: 'flex',
+                                    justifyContent: 'center',
+                                    alignItems: 'center',
+                                    position: 'relative',
+                                }}
+                            >
+                                <Typography.Text tag='span' view='primary-medium' color='secondary'>
+                                    FirstLevel
+                                </Typography.Text>
+                            </div>
+                        </div>
+                    </BackgroundPlate>
+
+                    <div>
+                        <Gap size='24' />
+                        <RadioGroup
+                            label={
+                                <Typography.Title
+                                    view='primary-small'
+                                    weight='400'
+                                    color='secondary'
+                                >
+                                    Page background
+                                </Typography.Title>
+                            }
+                            onChange={handlePageBGChange}
+                            value={pageColor}
+                        >
+                            <Radio label='Base BG Alt' value='base-bg-alt' size='24' />
+                            <Radio label='Base BG' value='base-bg' size='24' />
+                        </RadioGroup>
+                        <Gap size='24' />
+                        <RadioGroup
+                            label={
+                                <Typography.Title
+                                    view='primary-small'
+                                    weight='400'
+                                    color='secondary'
+                                >
+                                    View
+                                </Typography.Title>
+                            }
+                            onChange={handleRadioChange}
+                            value={view}
+                        >
+                            <Radio label='Primary' value={BackgroundPlateView.Primary} size='24' />
+                            <Radio
+                                label='Secondary'
+                                value={BackgroundPlateView.Secondary}
+                                size='24'
+                            />
+                            <Radio label='Colored' value={BackgroundPlateView.Colored} size='24' />
+                            <Radio
+                                label='DropZone'
+                                value={BackgroundPlateView.Dropzone}
+                                size='24'
+                            />
+                            <Radio label='Border' value={BackgroundPlateView.Border} size='24' />
+                        </RadioGroup>
+                        <Gap size='24' />
+                        <Typography.Title view='primary-small' weight='400' color='secondary'>
+                            Параметры
+                        </Typography.Title>
+                        <Gap size='16' />
+                        <Switch
+                            block={true}
+                            checked={showSkeleton}
+                            label='Показать скелетон'
+                            onChange={handleShowSkeletonChange}
+                        />
+                        <Gap size='16' />
+                        <Switch
+                            block={true}
+                            checked={hover}
+                            label='Анимация Hover'
+                            disabled={view === BackgroundPlateView.Border}
+                            onChange={handleHoverChange}
+                        />
+                    </div>
+                </div>
+            </React.Fragment>
+        );
+    })}
+</React.Fragment>
+```
+
+## Second level
+
+Имеет скругления 8px и располагаются поверх внешних
+
+```jsx live
+<React.Fragment>
+    {React.createElement(() => {
+        const BACKGROUND_COLOR_MAP = {
+            'base-bg-alt': '#F3F4F5',
+            'base-bg': '#FFFFFF',
+        };
+        const [pageColor, setPageColor] = React.useState('base-bg-alt');
+        const [innerView, setInnerView] = React.useState(BackgroundPlateView.Primary);
+        const [hover, setHover] = React.useState(false);
+        const [showSkeleton, setShowSkeleton] = React.useState(false);
+
+        const handleRadioChange = (_, { value }) => {
+            setInnerView(value);
+        };
+
+        const handleHoverChange = () => {
+            setHover((v) => !v);
+        };
+
+        const handlePageBGChange = (_, { value }) => {
+            setPageColor(value);
+        };
+
+        const handleShowSkeletonChange = () => {
+            setShowSkeleton((v) => !v);
+        };
+
+        return (
+            <React.Fragment>
+                <div
+                    data-test-id='outer-main'
+                    style={{
+                        background: BACKGROUND_COLOR_MAP[pageColor],
+                        padding: 20,
+                        margin: '-20px',
+                        boxSizing: 'border-box',
+                        transition: 'background-color 0.5s ease',
+                    }}
+                >
+                    <BackgroundPlate hasHover={false} backgroundColor={pageColor}>
+                        <div style={{ padding: 24 }}>
+                            <BackgroundPlate
+                                view={innerView}
+                                hasHover={hover}
+                                level='inner'
+                                backgroundColor={pageColor}
+                                showSkeleton={showSkeleton}
+                            >
+                                <div>
+                                    <div
+                                        style={{
+                                            height: 96,
+                                            display: 'flex',
+                                            justifyContent: 'center',
+                                            alignItems: 'center',
+                                            position: 'relative',
+                                        }}
+                                    >
+                                        <Typography.Text
+                                            tag='span'
+                                            view='primary-medium'
+                                            className='background-plate-demo__text'
+                                            color='secondary'
+                                        >
+                                            SecondLevel
+                                        </Typography.Text>
+                                    </div>
+                                </div>
+                            </BackgroundPlate>
+                        </div>
+                    </BackgroundPlate>
+                    <div>
+                        <Gap size='24' />
+                        <RadioGroup
+                            label={
+                                <Typography.Title
+                                    view='primary-small'
+                                    weight='400'
+                                    color='secondary'
+                                >
+                                    Page background
+                                </Typography.Title>
+                            }
+                            onChange={handlePageBGChange}
+                            value={pageColor}
+                        >
+                            <Radio label='Base BG Alt' value='base-bg-alt' size='24' />
+                            <Radio label='Base BG' value='base-bg' size='24' />
+                        </RadioGroup>
+                        <Gap size='24' />
+                        <RadioGroup
+                            label={
+                                <Typography.Title
+                                    view='primary-small'
+                                    weight='400'
+                                    color='secondary'
+                                >
+                                    View
+                                </Typography.Title>
+                            }
+                            onChange={handleRadioChange}
+                            value={innerView}
+                        >
+                            <Radio label='Primary' value={BackgroundPlateView.Primary} size='24' />
+                            <Radio label='Colored' value={BackgroundPlateView.Colored} size='24' />
+                            <Radio
+                                label='DropZone'
+                                value={BackgroundPlateView.Dropzone}
+                                size='24'
+                            />
+                            <Radio label='Border' value={BackgroundPlateView.Border} size='24' />
+                        </RadioGroup>
+                        <Gap size='24' />
+                        <Typography.Title view='primary-small' weight='400' color='secondary'>
+                            Параметры
+                        </Typography.Title>
+                        <Gap size='16' />
+                        <Switch
+                            block={true}
+                            checked={showSkeleton}
+                            label='Показать скелетон'
+                            onChange={handleShowSkeletonChange}
+                        />
+                        <Gap size='16' />
+                        <Switch
+                            block={true}
+                            checked={hover}
+                            label='Анимация Hover'
+                            onChange={handleHoverChange}
+                        />
+                    </div>
+                </div>
+            </React.Fragment>
+        );
+    })}
+</React.Fragment>
+```

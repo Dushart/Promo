@@ -1,0 +1,145 @@
+## Анатомия и поведение
+
+Карточка включает текст, настраиваемый слот внизу и изображение, и имеет компактный вид.
+
+```jsx live
+render(() => {
+    const [compactView, setCompactView] = React.useState(false);
+    const [orientation, setOrientation] = React.useState('vertical');
+    const [graphicPosition, setGraphicPosition] = React.useState('left');
+
+    const handleRadioGroupChange = (_, { value }) => {
+        setOrientation(value);
+    };
+
+    const handlePositionChange = (_, { value }) => {
+        setGraphicPosition(value);
+    };
+
+    return (
+        <div className='benefit-card-demo'>
+            <div style={{ maxWidth: 400 }}>
+                <BenefitCard
+                    title='Title'
+                    subtitle='Subtitle'
+                    compactView={compactView}
+                    orientation={orientation}
+                    graphicPosition={graphicPosition}
+                    graphicContent={{
+                        type: 'image',
+                        addon: <img src={BenefitCardDemoImage} />,
+                    }}
+                />
+            </div>
+            <Gap size={20} />
+            <Switch
+                block={true}
+                checked={compactView}
+                label='Compact view'
+                onChange={() => setCompactView((prevState) => !prevState)}
+            />
+            <Gap size={20} />
+            <RadioGroupDesktop
+                label={
+                    <Typography.Text view='primary-medium' color='secondary'>
+                        Card orientation
+                    </Typography.Text>
+                }
+                direction='vertical'
+                name='radioGroup'
+                onChange={handleRadioGroupChange}
+                value={orientation}
+            >
+                <Radio label='Vertical' value='vertical' size={24} />
+                <Radio label='Horizontal' value='horizontal' size={24} />
+            </RadioGroupDesktop>
+            <Gap size={20} />
+            <RadioGroupDesktop
+                label={
+                    <Typography.Text view='primary-medium' color='secondary'>
+                        Graphic position
+                    </Typography.Text>
+                }
+                direction='vertical'
+                name='radioGroup'
+                onChange={handlePositionChange}
+                value={graphicPosition}
+            >
+                <Radio label='Left' value='left' size={24} />
+                <Radio label='Right' value='right' size={24} />
+            </RadioGroupDesktop>
+        </div>
+    );
+});
+```
+
+## Графика
+
+Графический элемент может быть представлен только в формате Image, IconView или Icon.
+
+```jsx live
+render(() => {
+    const [graphicPreset, setGraphicPreset] = React.useState('image');
+
+    const handlePresetChange = (_, { value }) => {
+        setGraphicPreset(value);
+    };
+
+    const getGraphicContent = () => {
+        switch (graphicPreset) {
+            case 'image':
+                return {
+                    type: 'image',
+                    addon: <img src={BenefitCardDemoImage} />,
+                };
+            case 'icon':
+                return {
+                    type: 'icon',
+                    addon: <DiamondsMIcon />,
+                };
+                break;
+
+            case 'icon-view':
+                return {
+                    type: 'icon-view',
+                    props: {
+                        children: <DiamondsMIcon color={colorLightTextPrimary} />,
+                    },
+                };
+                break;
+
+            default:
+                break;
+        }
+    };
+
+    return (
+        <div className='benefit-card-demo'>
+            <div style={{ maxWidth: 400 }}>
+                <BenefitCard
+                    title='Title'
+                    subtitle='Subtitle'
+                    graphicContent={getGraphicContent()}
+                    orientation='vertical'
+                />
+            </div>
+            <Gap size={20} />
+            <RadioGroupDesktop
+                label={
+                    <Typography.Text view='primary-medium' color='secondary'>
+                        Graphic presets
+                    </Typography.Text>
+                }
+                direction='vertical'
+                name='radioGroup'
+                onChange={handlePresetChange}
+                value={graphicPreset}
+            >
+                <Radio label='Image' value='image' size={24} />
+                <Radio label='IconView' value='icon-view' size={24} />
+                <Radio label='Icon' value='icon' size={24} />
+            </RadioGroupDesktop>
+        </div>
+    );
+});
+```

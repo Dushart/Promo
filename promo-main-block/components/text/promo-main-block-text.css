@@ -1,0 +1,17 @@
+@import '@alfalab/core-components/vars/bundle/corp.css';
+
+.promo-main-block-text {
+    &_padding {
+        &_desktop {
+            margin-bottom: var(--gap-20);
+        }
+
+        &_mobile {
+            margin-bottom: var(--gap-16);
+        }
+    }
+
+    &_compact {
+        margin-bottom: var(--gap-16);
+    }
+}

@@ -1,0 +1,26 @@
+@import '@alfalab/core-components/vars/bundle/corp.css';
+
+.faq-item {
+    &__container {
+        justify-content: space-between;
+    }
+
+    &_limit-width {
+        max-width: 848px;
+    }
+
+    &_border {
+        padding-bottom: var(--gap-20);
+        border-bottom: 1px solid var(--color-light-neutral-translucent-300);
+    }
+
+    &__header {
+        &_promo-desktop {
+            @mixin headline-system_xsmall;
+        }
+
+        &_promo-mobile {
+            @mixin headline-system-mobile_xsmall;
+        }
+    }
+}

@@ -1,0 +1,271 @@
+## Анатомия и поведение
+
+Компонент состоит из следующих основных элементов: заголовка, подзаголовка, группы кнопок и изображения. Вёрстка компонента различается в зависимости от контекста использования — на странице (page) или в модальном окне (modal). Поддерживает настройку фонового оформления через параметр background.
+
+```jsx live
+render(() => {
+    const [background, setBackground] = React.useState(false);
+    const [blurEffect, setBlurEffect] = React.useState(false);
+
+    const [modalVisible, setModalVisible] = React.useState(false);
+
+    const handleBackgroundChange = () => {
+        setBackground(!background);
+    };
+
+    const handleBlurEffectChange = () => {
+        setBlurEffect(!blurEffect);
+    };
+
+    const handleModalOpen = () => {
+        setModalVisible(true);
+    };
+
+    const handleModalClose = () => {
+        setModalVisible(false);
+    };
+
+    return (
+        <div
+            style={{
+                background: '#F3F4F5',
+                padding: 20,
+                margin: -20,
+                boxSizing: 'border-box',
+            }}
+        >
+            <PromoMainBlockDesktop
+                background={background}
+                title='Title'
+                subtitle='Subtitle'
+                primaryButtonProps={{ label: 'Label' }}
+                imageProps={{
+                    src: DemoPromoImage,
+                }}
+                blurEffect={blurEffect}
+                view='page'
+            />
+
+            <UniversalModalDesktop
+                open={modalVisible}
+                width={1140}
+                height={720}
+                onClose={handleModalClose}
+                zIndex={100}
+                margin={{
+                    top: 72,
+                }}
+            >
+                <UniversalModalDesktop.Header hasCloser={true} sticky />
+                <PromoMainBlockDesktop
+                    background={background}
+                    title='Title'
+                    subtitle='Subtitle'
+                    primaryButtonProps={{ label: 'Label' }}
+                    imageProps={{
+                        src: DemoPromoImage,
+                    }}
+                    blurEffect={blurEffect}
+                    view='modal'
+                />
+            </UniversalModalDesktop>
+            <Gap size={16} />
+            <Button view='secondary' onClick={handleModalOpen} block={true}>
+                Показать в модалке
+            </Button>
+            <Gap size={24} />
+            <Switch
+                block={true}
+                checked={background}
+                label='Background'
+                onChange={handleBackgroundChange}
+            />
+            <Gap size={12} />
+            <Switch
+                block={true}
+                checked={blurEffect}
+                label='BlurEffect'
+                onChange={handleBlurEffectChange}
+            />
+        </div>
+    );
+});
+//MOBILE
+render(() => {
+    const [background, setBackground] = React.useState(false);
+
+    const handleBackgroundChange = () => {
+        setBackground(!background);
+    };
+
+    return (
+        <div
+            style={{
+                background: 'white',
+                padding: 0,
+                margin: -20,
+                boxSizing: 'border-box',
+            }}
+        >
+            <PromoMainBlockMobile
+                background={background}
+                title='Title'
+                subtitle='Subtitle'
+                primaryButtonProps={{ label: 'Label' }}
+                imageProps={{
+                    src: DemoPromoImage,
+                }}
+                content={<div style={{ height: 400 }} />}
+            />
+            <Gap size={12} />
+            <div style={{ padding: '0 24px' }}>
+                <Switch
+                    block={true}
+                    checked={background}
+                    label='Background'
+                    onChange={handleBackgroundChange}
+                />
+            </div>
+            <div style={{ height: 65 }} />
+        </div>
+    );
+});
+```
+
+## Оформление
+
+Компонент поддерживает два режима оформления: light и dark. Переключение между режимами осуществляется только при активном состоянии параметра background.
+
+```jsx live
+render(() => {
+    const [appearance, setAppearance] = React.useState('light');
+
+    const [modalVisible, setModalVisible] = React.useState(false);
+
+    const handleRadioChange = (_, payload) => {
+        setAppearance(payload.value);
+    };
+
+    const handleModalOpen = () => {
+        setModalVisible(true);
+    };
+
+    const handleModalClose = () => {
+        setModalVisible(false);
+    };
+
+    return (
+        <div
+            style={{
+                background: '#F3F4F5',
+                padding: 20,
+                margin: -20,
+                boxSizing: 'border-box',
+            }}
+        >
+            <PromoMainBlockDesktop
+                primaryButtonProps={{ label: 'Label' }}
+                title='Title'
+                subtitle='Subtitle'
+                imageProps={{
+                    src: DemoPromoImage,
+                }}
+                blurEffect={true}
+                appearance={appearance}
+                view='page'
+            />
+
+            <UniversalModalDesktop
+                open={modalVisible}
+                width={1140}
+                height={720}
+                onClose={handleModalClose}
+                zIndex={100}
+                margin={{
+                    top: 72,
+                }}
+            >
+                <UniversalModalDesktop.Header colors='inverted' hasCloser={true} sticky />
+                <PromoMainBlockDesktop
+                    primaryButtonProps={{ label: 'Label' }}
+                    title='Title'
+                    subtitle='Subtitle'
+                    imageProps={{
+                        src: DemoPromoImage,
+                    }}
+                    blurEffect={true}
+                    appearance={appearance}
+                    view='modal'
+                />
+            </UniversalModalDesktop>
+            <Gap size={16} />
+            <Button view='secondary' onClick={handleModalOpen} block={true}>
+                Показать в модалке
+            </Button>
+            <Gap size={24} />
+            <RadioGroupDesktop
+                label={
+                    <Typography.Text view='primary-medium' color='secondary'>
+                        Appearance
+                    </Typography.Text>
+                }
+                direction='vertical'
+                name='radioGroup'
+                onChange={handleRadioChange}
+                value={appearance}
+            >
+                <Radio label='Light' value='light' size={24} />
+                <Radio label='Dark' value='dark' size={24} />
+            </RadioGroupDesktop>
+        </div>
+    );
+});
+//MOBILE
+render(() => {
+    const [appearance, setAppearance] = React.useState('light');
+
+    const handleRadioChange = (_, payload) => {
+        setAppearance(payload.value);
+    };
+
+    return (
+        <div
+            style={{
+                background: 'white',
+                padding: 0,
+                margin: -20,
+                boxSizing: 'border-box',
+            }}
+        >
+            <PromoMainBlockMobile
+                primaryButtonProps={{ label: 'Label' }}
+                background={true}
+                title='Title'
+                subtitle='Subtitle'
+                imageProps={{
+                    src: DemoPromoImage,
+                }}
+                appearance={appearance}
+            />
+            <Gap size={12} />
+            <div style={{ padding: '0 24px' }}>
+                <RadioGroupDesktop
+                    label={
+                        <Typography.Text view='primary-medium' color='secondary'>
+                            Appearance
+                        </Typography.Text>
+                    }
+                    direction='vertical'
+                    name='radioGroup'
+                    onChange={handleRadioChange}
+                    value={appearance}
+                >
+                    <Radio label='Light' value='light' size={24} />
+                    <Radio label='Dark' value='dark' size={24} />
+                </RadioGroupDesktop>
+            </div>
+            <div style={{ height: 50 }} />
+        </div>
+    );
+});
+```

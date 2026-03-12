@@ -1,0 +1,63 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { Link } from '@alfalab/core-components/link';
+import { ComponentHeader, Tabs } from '../../../.storybook/blocks';
+import { FAQ } from '../faq';
+
+import Description from './description.mdx';
+import Development from './development.mdx';
+
+<Meta
+    title="Components/FAQ"
+    component={FAQ}
+    argTypes={{
+        dataTestId: {
+            control: false
+        },
+        className: {
+            control: false
+        }
+    }}
+/>
+
+{/* Canvas */}
+
+export const Template = (args) => <FAQ {...args} />;
+
+<Story
+    name='FAQ'
+    args={{
+        items: [
+            {
+                id: 'qa1',
+                question: 'Lorem ipsum dolor sit amet?',
+                answer: 'Сonsectetur adipiscing elit!'
+            },
+            {
+                id: 'qa2',
+                question: 'Sed do eiusmod tempor?',
+                answer: 'Incididunt ut labore et dolore magna aliqua.'
+            },
+            {
+                id: 'qa3',
+                question: 'Ut enim ad minim veniam?',
+                answer: <Link url='#' text={'Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat'}/>
+            }
+        ]
+    }}
+>
+    {Template.bind({})}
+</Story>
+
+{/* Docs */}
+
+<ComponentHeader
+    name='FAQ'
+    componentName='faq'
+/>
+
+Информационный блок с ответами на часто задаваемые вопросы
+
+<Tabs
+    description={<Description />}
+    development={<Development />}
+/>

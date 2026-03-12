@@ -1,0 +1,15 @@
+@import '@alfalab/core-components/vars/bundle/corp.css';
+
+.faq {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-24);
+
+    &_promo-desktop {
+        gap: var(--gap-12);
+    }
+
+    &_promo-mobile {
+        gap: var(--gap-8);
+    }
+}

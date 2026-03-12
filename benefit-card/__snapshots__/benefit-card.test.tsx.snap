@@ -1,0 +1,263 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BenefitCard Additional props should apply dataTestId 1`] = `
+<div>
+  <div>
+    <div
+      class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePadding20 backgroundPlatePrimary backgroundPlateGray backgroundPlateOuter backgroundPlateMobileOuter backgroundPlateMobile benefit-card benefit-card_orientation_horizontal benefit-card_mobile"
+      data-test-id="test-card"
+    >
+      <div
+        class="benefit-card__content benefit-card__content_aling_start"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard Additional props should display title and subtitle 1`] = `
+<div
+  class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePadding20 backgroundPlatePrimary backgroundPlateGray backgroundPlateOuter backgroundPlateMobileOuter backgroundPlateMobile benefit-card benefit-card_orientation_horizontal benefit-card_mobile"
+  data-test-id="benefit-card"
+>
+  <div
+    class="benefit-card__content benefit-card__content_aling_start"
+  >
+    <div
+      class="benefit-card__text benefit-card__text_mobile"
+    >
+      <div
+        class="benefit-card__text-block"
+      >
+        <div
+          class="component component xsmall primary"
+        >
+          Test Title
+        </div>
+      </div>
+      <div
+        class="benefit-card__text-block"
+      >
+        <span
+          class="secondary primary-small"
+        >
+          Test Subtitle
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard Additional props should pass className 1`] = `
+<div>
+  <div>
+    <div
+      class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePadding20 backgroundPlatePrimary backgroundPlateGray backgroundPlateOuter backgroundPlateMobileOuter backgroundPlateMobile benefit-card test-class benefit-card_orientation_horizontal benefit-card_mobile"
+      data-test-id="benefit-card"
+    >
+      <div
+        class="benefit-card__content benefit-card__content_aling_start"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard BackgroundPlate should render BackgroundPlate when enabled 1`] = `
+<div>
+  <div>
+    <div
+      class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePadding20 backgroundPlatePrimary backgroundPlateGray backgroundPlateOuter backgroundPlateMobileOuter backgroundPlateMobile benefit-card benefit-card_orientation_horizontal benefit-card_mobile"
+      data-test-id="benefit-card"
+    >
+      <div
+        class="benefit-card__content benefit-card__content_aling_start"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard BackgroundPlate should render plain div when disabled 1`] = `
+<div>
+  <div>
+    <div
+      class="benefit-card benefit-card_orientation_horizontal benefit-card_mobile"
+      data-test-id="benefit-card"
+    >
+      <div
+        class="benefit-card__content benefit-card__content_aling_start"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard BottomSlot behavior should render Link for "link" type 1`] = `
+<div>
+  <div>
+    <div
+      class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePadding20 backgroundPlatePrimary backgroundPlateGray backgroundPlateOuter backgroundPlateMobileOuter backgroundPlateMobile benefit-card benefit-card_orientation_horizontal benefit-card_mobile"
+      data-test-id="benefit-card"
+    >
+      <div
+        class="benefit-card__content benefit-card__content_aling_start"
+      >
+        <div
+          class="benefit-card__bottom-addon"
+        >
+          <a
+            class="component primary withoutUnderline withAddons"
+          >
+            <span>
+              <span
+                class="text"
+              >
+                Link
+              </span>
+            </span>
+            <span
+              class="addons"
+            >
+              <svg
+                fill="currentColor"
+                focusable="false"
+                height="16"
+                role="img"
+                viewBox="0 0 16 16"
+                width="16"
+              >
+                <path
+                  clip-rule="evenodd"
+                  d="M5.854 2.293L4.439 3.707 8.732 8 4.44 12.293l1.415 1.414L11.56 8 5.854 2.293z"
+                  fill-rule="evenodd"
+                />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard BottomSlot behavior should render custom slot for "custom-slot" type 1`] = `
+<div>
+  <div>
+    <div
+      class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePadding20 backgroundPlatePrimary backgroundPlateGray backgroundPlateOuter backgroundPlateMobileOuter backgroundPlateMobile benefit-card benefit-card_orientation_horizontal benefit-card_mobile"
+      data-test-id="benefit-card"
+    >
+      <div
+        class="benefit-card__content benefit-card__content_aling_start"
+      >
+        <div
+          class="benefit-card__bottom-addon"
+        >
+          <div
+            data-test-id="custom-slot"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard Compact view should apply compact paddings on desktop 1`] = `
+<div>
+  <div>
+    <div
+      class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePadding24 backgroundPlatePrimary backgroundPlateWhite backgroundPlateOuter backgroundPlateDesktopOuter backgroundPlateDesktop benefit-card benefit-card_orientation_horizontal benefit-card_compact-view"
+      data-test-id="benefit-card"
+    >
+      <div
+        class="benefit-card__content benefit-card__content_aling_start"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard Compact view should apply compact paddings on mobile 1`] = `
+<div>
+  <div>
+    <div
+      class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePadding16 backgroundPlatePrimary backgroundPlateGray backgroundPlateOuter backgroundPlateMobileOuter backgroundPlateMobile benefit-card benefit-card_orientation_horizontal benefit-card_compact-view benefit-card_mobile"
+      data-test-id="benefit-card"
+    >
+      <div
+        class="benefit-card__content benefit-card__content_aling_start"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard Graphic content rendering should render SuperEllipse for "icon-view" graphicContent 1`] = `
+<div>
+  <div>
+    <div
+      class="benefit-card benefit-card_orientation_horizontal benefit-card_mobile"
+      data-test-id="benefit-card"
+    >
+      <div
+        class="benefit-card__graphic-wrapper benefit-card__graphic-wrapper_mobile"
+      >
+        <div
+          data-test-id="super-ellipse"
+        />
+      </div>
+      <div
+        class="benefit-card__content benefit-card__content_aling_start"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard Graphic content rendering should render custom addon for "image/icon" graphicContent 1`] = `
+<div>
+  <div>
+    <div
+      class="benefit-card benefit-card_orientation_horizontal benefit-card_mobile"
+      data-test-id="benefit-card"
+    >
+      <div
+        class="benefit-card__graphic-wrapper benefit-card__graphic-wrapper_graphic-type_small-image benefit-card__graphic-wrapper_image benefit-card__graphic-wrapper_mobile"
+      >
+        <div
+          data-test-id="custom-addon"
+        />
+      </div>
+      <div
+        class="benefit-card__content benefit-card__content_aling_start"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`BenefitCard Orientation and positioning should apply horizontal layout styles 1`] = `
+<div
+  class="benefit-card benefit-card_orientation_horizontal benefit-card_space-between benefit-card_mobile"
+  data-test-id="benefit-card"
+>
+  <div
+    class="benefit-card__content benefit-card__content_aling_start"
+  />
+</div>
+`;
+
+exports[`BenefitCard Orientation and positioning should apply vertical layout styles 1`] = `
+<div
+  class="benefit-card benefit-card_orientation_vertical benefit-card_mobile"
+  data-test-id="benefit-card"
+>
+  <div
+    class="benefit-card__content benefit-card__content_flex"
+  />
+</div>
+`;

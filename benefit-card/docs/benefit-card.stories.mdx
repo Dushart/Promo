@@ -1,0 +1,37 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { ComponentHeader, Tabs } from '../../../.storybook/blocks';
+
+import { BenefitCard } from '../benefit-card';
+
+import Description from './description.mdx';
+import Development from './development.mdx';
+
+import './demo.css';
+
+<Meta title='Components/BenefitCard' component={BenefitCard} argTypes={{}} />
+
+{/* Canvas */}
+
+export const Template = (args) => (
+    <BenefitCard
+        title='Title 22-26'
+        subtitle='Subtitle 16-24'
+        graphicContent={{
+            type: 'icon-view',
+        }}
+        rightTitleAddon={<div className="title-addon" />}
+        rightSubtitleAddon={<div className="title-addon" />}
+    />
+);
+
+<Story name='BenefitCard' args={{}}>
+    {Template.bind({})}
+</Story>
+
+{/* Docs */}
+
+<ComponentHeader name='BenefitCard' componentName='benefit-card' />
+
+Блок с текстом и картинкой
+
+<Tabs description={<Description />} development={<Development />} />

@@ -1,0 +1,46 @@
+@import '@alfalab/core-components/vars/bundle/corp.css';
+
+.overlay {
+    position: absolute;
+    top: -1px;
+    bottom: -1px;
+    left: -1px;
+    right: -1px;
+    box-sizing: border-box;
+    gap: calc(var(--gap-16) / 2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--border-radius-12);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+
+    &Visible {
+        opacity: 1;
+        border: 1px dashed var(--color-light-border-underline-inverted);
+    }
+
+    &Error {
+        border: none;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        left: 0;
+    }
+
+    &Primary {
+        background: var(--color-static-bg-primary-light);
+    }
+
+    &Inner {
+        border-radius: var(--border-radius-8);
+    }
+
+    &Primary&Inner,
+    &Secondary {
+        /* TO DO поменять на переменную после обновления core-components */
+        background: rgba(38, 55, 88, 0.06);
+    }
+}

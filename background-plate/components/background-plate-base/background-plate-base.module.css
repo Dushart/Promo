@@ -1,0 +1,199 @@
+@import '@alfalab/core-components/vars/bundle/corp.css';
+
+/* TODO переработать стили компонента, чтобы не перебивались кастомные из-за высокой специфичности по двум и более классам */
+.backgroundPlate {
+    box-sizing: border-box;
+    border: 1px solid transparent;
+
+    &Clickable {
+        cursor: pointer;
+        transition-property: box-shadow, background-color, opacity, border;
+        transition-duration: 0.3s;
+    }
+
+    &Border {
+        background-color: transparent;
+        border-color: var(--color-light-neutral-translucent-300);
+    }
+
+    &WithoutBorder {
+        border: 0;
+    }
+
+    &WithBorder {
+        border: 1px solid var(--color-dark-neutral-translucent-300-hover);
+    }
+
+    &Primary {
+        &.backgroundPlateOuter {
+            background-color: var(--color-light-base-bg-alt-secondary);
+
+            &.backgroundPlateClickable&.backgroundPlateWhite {
+                &:hover {
+                    box-shadow: var(--shadow-s);
+                }
+            }
+        }
+
+        &.backgroundPlateGray {
+            background-color: var(--color-light-neutral-translucent-100);
+
+            &.backgroundPlateClickable {
+                &:hover {
+                    background-color: var(--color-light-neutral-translucent-200);
+                }
+            }
+        }
+
+        &.backgroundPlateInner {
+            background-color: var(--color-light-base-bg-alt-tertiary);
+            box-shadow: none;
+
+            &.backgroundPlateClickable {
+                &:hover {
+                    background-color: var(--color-light-neutral-translucent-200);
+                }
+            }
+
+            &.backgroundPlateWhite {
+                background-color: var(--color-light-base-bg-alt-secondary);
+
+                &.backgroundPlateClickable {
+                    &:hover {
+                        box-shadow: var(--shadow-s);
+                        background-color: var(--color-light-base-bg-alt-secondary);
+                    }
+                }
+            }
+        }
+    }
+
+    &Secondary {
+        background-color: var(--color-light-specialbg-secondary-transparent);
+
+        &.backgroundPlateClickable {
+            &:hover {
+                background-color: var(--color-light-specialbg-component);
+            }
+        }
+    }
+
+    &Colored {
+        background-color: var(--color-light-bg-info);
+
+        &.backgroundPlateClickable {
+            &:hover {
+                opacity: 0.8;
+            }
+        }
+    }
+
+    &DropZone {
+        border-color: var(--color-light-status-negative);
+        border-style: dashed;
+
+        /*
+            Перекрываем коровский стиль
+        */
+        &.backgroundPlateOuter {
+            background-color: var(--color-light-base-bg-alt-secondary);
+
+            &.backgroundPlateGray {
+                background-color: var(--color-light-base-bg-secondary);
+
+                &:hover {
+                    background-color: var(--color-light-base-bg-secondary);
+                }
+            }
+
+            &:hover {
+                background-color: var(--color-light-base-bg-alt-secondary);
+            }
+        }
+
+        &.backgroundPlateInner {
+            background-color: var(--color-light-base-bg-alt-secondary);
+            box-shadow: none;
+
+            &:hover {
+                background-color: var(--color-light-base-bg-alt-secondary);
+            }
+        }
+
+        /*
+            Из-за того что кастомим цвет бордера коровской дропзоны, то при ошибки
+            наши цвета перебивают цвет ошибки из коровской дропзоны по дефолту
+        */
+        &.backgroundPlateWithoutError {
+            border: 1px dashed var(--color-light-border-underline);
+        }
+
+        &.backgroundPlateWithoutError&.backgroundPlateClickable {
+            &:hover {
+                border: 1px dashed var(--color-light-border-underline-inverted);
+            }
+
+            &.backgroundPlateGray {
+                &:hover {
+                    background-color: var(--color-light-specialbg-component);
+                }
+            }
+        }
+    }
+
+    &Padding16 {
+        padding: var(--gap-16);
+    }
+
+    &Padding20 {
+        padding: var(--gap-20);
+    }
+
+    &Padding24 {
+        padding: var(--gap-24);
+    }
+
+    &Padding32 {
+        padding: var(--gap-32);
+    }
+
+    &Desktop {
+        &Outer {
+            border-radius: var(--border-radius-16);
+        }
+
+        &Inner {
+            border-radius: var(--border-radius-12);
+        }
+
+        &Promo {
+            &Outer {
+                border-radius: var(--border-radius-24);
+            }
+
+            &Inner {
+                border-radius: var(--border-radius-16);
+            }
+        }
+    }
+
+    &Mobile {
+        &Outer {
+            border-radius: var(--border-radius-24);
+        }
+
+        &Inner {
+            border-radius: var(--border-radius-16);
+        }
+
+        &Promo {
+            &Outer {
+                border-radius: var(--border-radius-24);
+            }
+
+            &Inner {
+                border-radius: var(--border-radius-16);
+            }
+        }
+    }
+}

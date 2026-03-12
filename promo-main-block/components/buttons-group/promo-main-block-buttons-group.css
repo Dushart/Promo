@@ -1,0 +1,35 @@
+@import '@alfalab/core-components/vars/bundle/corp.css';
+
+.promo-main-block-buttons-group {
+    margin-top: var(--gap-24);
+
+    &_modal-view {
+        margin-top: var(--gap-32);
+    }
+
+    &_hide-margin {
+        margin-top: 0;
+    }
+
+    &__primary {
+        &_margin {
+            &_vertical {
+                margin-bottom: var(--gap-16);
+            }
+
+            &_horizontal {
+                margin-right: var(--gap-16);
+            }
+        }
+
+        &_static-colors {
+            background-color: var(--color-static-accent-primary);
+            color: var(--color-static-text-primary-inverted);
+
+            &:hover {
+                background-color: var(--color-static-accent-primary-hover);
+                color: var(--color-static-text-primary-inverted-hover);
+            }
+        }
+    }
+}

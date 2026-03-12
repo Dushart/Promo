@@ -1,0 +1,35 @@
+import { Meta, Story } from '@storybook/addon-docs';
+import { ComponentHeader, Tabs } from '../../../.storybook/blocks';
+import DemoPromoImage from '../../../.storybook/assets/demo-promo-image.png';
+
+import { PromoMainBlock } from '..';
+
+import Description from './description.mdx';
+import Development from './development.mdx';
+
+<Meta title='Components/PromoMainBlock' component={PromoMainBlock} argTypes={{}} />
+
+export const Template = (args) => {
+    return (
+        <PromoMainBlock
+            title='Title'
+            subtitle='Subtitle'
+            {...args}
+            imageProps={{
+                src: DemoPromoImage,
+            }}
+        />
+    );
+};
+
+<Story name='PromoMainBlock' args={{}}>
+    {Template.bind({})}
+</Story>
+
+{/* Docs */}
+
+<ComponentHeader name='PromoMainBlock' componentName='promo-main-block' />
+
+Главный блок для промо страниц
+
+<Tabs description={<Description />} development={<Development />} />

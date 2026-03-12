@@ -1,0 +1,762 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PromoMainBlock should apply appearance="dark" 1`] = `
+<div>
+  <div
+    class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePromo backgroundPlateColored backgroundPlateWhite backgroundPlateOuter backgroundPlateDesktopPromoOuter backgroundPlateDesktop promo-main-block-destkop__wrapper promo-main-block-destkop__wrapper_view_page"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-destkop__content promo-main-block-destkop__content_view_page"
+    >
+      <div
+        class="promo-main-block-destkop__content-wrapper promo-main-block-destkop__content-wrapper_view_page"
+      >
+        <div>
+          <div>
+            <div
+              class="component component promo-main-block-text promo-main-block-text_padding_desktop large primary-inverted"
+            >
+              Promo Title
+            </div>
+            <span
+              class="primary-inverted primary-medium"
+            >
+              Promo Subtitle
+            </span>
+          </div>
+        </div>
+        <div
+          class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_horizontal"
+          data-test-id="promo-main-block-buttons-group"
+        >
+          <button
+            class="component primary size-56 hug size-56 component primary component primary promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_horizontal promo-main-block-buttons-group__primary_static-colors"
+            type="button"
+          >
+            <span
+              class="label stretchText"
+            >
+              Primary
+            </span>
+          </button>
+          <button
+            class="component secondary size-56 hug size-56 component secondary component secondary"
+            type="button"
+          >
+            <span
+              class="label stretchText"
+            >
+              Secondary
+            </span>
+          </button>
+        </div>
+      </div>
+      <div
+        class="promo-main-block-destkop__image-wrapper promo-main-block-destkop__image-wrapper_view_page"
+      >
+        <div
+          class="promo-main-block-destkop__image-container promo-main-block-destkop__image-container_view_page"
+        >
+          <img
+            alt="Test Image"
+            src="/test-image.jpg"
+          />
+        </div>
+      </div>
+    </div>
+    <div
+      class="promo-main-block-destkop__blur"
+      data-test-id="promo-main-block-blur"
+    />
+  </div>
+</div>
+`;
+
+exports[`PromoMainBlock should apply appearance="dark" in mobile 1`] = `
+<div>
+  <div
+    class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePromo backgroundPlateColored backgroundPlateWhite backgroundPlateOuter backgroundPlateMobilePromoOuter backgroundPlateMobile promo-main-block-mobile"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-mobile__image-wrapper"
+    >
+      <div
+        class="promo-main-block-mobile__image-container"
+      >
+        <img
+          alt="Test Image"
+          src="/test-image.jpg"
+        />
+      </div>
+    </div>
+    <div
+      class="promo-main-block-mobile__content-wrapper"
+    >
+      <div>
+        <div
+          class="component component promo-main-block-text promo-main-block-text_padding_mobile large primary"
+        >
+          Promo Title
+        </div>
+        <span
+          class="primary primary-medium"
+        >
+          Promo Subtitle
+        </span>
+      </div>
+      <div
+        class="promo-main-block-mobile__custom-addon"
+      />
+      <div
+        class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_horizontal"
+        data-test-id="promo-main-block-buttons-group"
+      >
+        <button
+          class="component primary size-56 hug size-56 component primary component primary promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_horizontal"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Primary
+          </span>
+        </button>
+        <button
+          class="component secondary size-56 hug size-56 component secondary component secondary"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Secondary
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PromoMainBlock should display buttons with correct props 1`] = `
+<div>
+  <div
+    class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePromo backgroundPlateSecondary backgroundPlateWhite backgroundPlateOuter backgroundPlateMobilePromoOuter backgroundPlateMobile promo-main-block-mobile"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-mobile__image-wrapper"
+    >
+      <div
+        class="promo-main-block-mobile__image-container"
+      >
+        <img
+          alt="Test Image"
+          src="/test-image.jpg"
+        />
+      </div>
+    </div>
+    <div
+      class="promo-main-block-mobile__content-wrapper"
+    >
+      <div>
+        <div
+          class="component component promo-main-block-text promo-main-block-text_padding_mobile large primary"
+        >
+          Promo Title
+        </div>
+        <span
+          class="primary primary-medium"
+        >
+          Promo Subtitle
+        </span>
+      </div>
+      <div
+        class="promo-main-block-mobile__custom-addon"
+      />
+      <div
+        class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_horizontal"
+        data-test-id="promo-main-block-buttons-group"
+      >
+        <button
+          class="component primary size-56 hug size-56 component primary component primary promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_horizontal"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Primary
+          </span>
+        </button>
+        <button
+          class="component secondary size-56 hug size-56 component secondary component secondary"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Secondary
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PromoMainBlock should hide background when withBackground={false} 1`] = `
+<div>
+  <div
+    class="promo-main-block-destkop__wrapper promo-main-block-destkop__wrapper_view_page promo-main-block-destkop__wrapper_without-background"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-destkop__content promo-main-block-destkop__content_view_page promo-main-block-destkop__content_without-background"
+    >
+      <div
+        class="promo-main-block-destkop__content-wrapper promo-main-block-destkop__content-wrapper_view_page promo-main-block-destkop__content-wrapper_without-background"
+      >
+        <div>
+          <div>
+            <div
+              class="component component promo-main-block-text promo-main-block-text_padding_desktop large primary"
+            >
+              Promo Title
+            </div>
+            <span
+              class="primary primary-medium"
+            >
+              Promo Subtitle
+            </span>
+          </div>
+        </div>
+        <div
+          class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_horizontal promo-main-block-buttons-group_hide-margin"
+          data-test-id="promo-main-block-buttons-group"
+        >
+          <button
+            class="component primary size-56 hug size-56 component primary component primary promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_horizontal"
+            type="button"
+          >
+            <span
+              class="label stretchText"
+            >
+              Primary
+            </span>
+          </button>
+          <button
+            class="component secondary size-56 hug size-56 component secondary component secondary"
+            type="button"
+          >
+            <span
+              class="label stretchText"
+            >
+              Secondary
+            </span>
+          </button>
+        </div>
+      </div>
+      <div
+        class="promo-main-block-destkop__image-wrapper promo-main-block-destkop__image-wrapper_without-background promo-main-block-destkop__image-wrapper_view_page"
+      >
+        <div
+          class="promo-main-block-destkop__image-container promo-main-block-destkop__image-container_without-background promo-main-block-destkop__image-container_view_page"
+        >
+          <img
+            alt="Test Image"
+            src="/test-image.jpg"
+          />
+        </div>
+      </div>
+    </div>
+    <div
+      class="promo-main-block-destkop__blur promo-main-block-destkop__blur_without-background"
+      data-test-id="promo-main-block-blur"
+    />
+  </div>
+</div>
+`;
+
+exports[`PromoMainBlock should hide background when withBackground={false} in mobile 1`] = `
+<div>
+  <div
+    class="promo-main-block-mobile"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-mobile__image-wrapper"
+    >
+      <div
+        class="promo-main-block-mobile__image-container"
+      >
+        <img
+          alt="Test Image"
+          src="/test-image.jpg"
+        />
+      </div>
+    </div>
+    <div
+      class="promo-main-block-mobile__content-wrapper"
+    >
+      <div>
+        <div
+          class="component component promo-main-block-text promo-main-block-text_padding_mobile large primary"
+        >
+          Promo Title
+        </div>
+        <span
+          class="primary primary-medium"
+        >
+          Promo Subtitle
+        </span>
+      </div>
+      <div
+        class="promo-main-block-mobile__custom-addon"
+      />
+      <div
+        class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_horizontal"
+        data-test-id="promo-main-block-buttons-group"
+      >
+        <button
+          class="component primary size-56 hug size-56 component primary component primary promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_horizontal"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Primary
+          </span>
+        </button>
+        <button
+          class="component secondary size-56 hug size-56 component secondary component secondary"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Secondary
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PromoMainBlock should pass imageProps correctly 1`] = `
+<div>
+  <div
+    class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePromo backgroundPlateSecondary backgroundPlateWhite backgroundPlateOuter backgroundPlateMobilePromoOuter backgroundPlateMobile promo-main-block-mobile"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-mobile__image-wrapper"
+    >
+      <div
+        class="promo-main-block-mobile__image-container"
+      >
+        <img
+          alt="New Alt"
+          src="/new-image.jpg"
+          width="300"
+        />
+      </div>
+    </div>
+    <div
+      class="promo-main-block-mobile__content-wrapper"
+    >
+      <div>
+        <div
+          class="component component promo-main-block-text promo-main-block-text_padding_mobile large primary"
+        >
+          Promo Title
+        </div>
+        <span
+          class="primary primary-medium"
+        >
+          Promo Subtitle
+        </span>
+      </div>
+      <div
+        class="promo-main-block-mobile__custom-addon"
+      />
+      <div
+        class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_horizontal"
+        data-test-id="promo-main-block-buttons-group"
+      >
+        <button
+          class="component primary size-56 hug size-56 component primary component primary promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_horizontal"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Primary
+          </span>
+        </button>
+        <button
+          class="component secondary size-56 hug size-56 component secondary component secondary"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Secondary
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PromoMainBlock should render by default 1`] = `
+<div>
+  <div
+    class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePromo backgroundPlateSecondary backgroundPlateWhite backgroundPlateOuter backgroundPlateMobilePromoOuter backgroundPlateMobile promo-main-block-mobile"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-mobile__image-wrapper"
+    >
+      <div
+        class="promo-main-block-mobile__image-container"
+      >
+        <img
+          alt="Test Image"
+          src="/test-image.jpg"
+        />
+      </div>
+    </div>
+    <div
+      class="promo-main-block-mobile__content-wrapper"
+    >
+      <div>
+        <div
+          class="component component promo-main-block-text promo-main-block-text_padding_mobile large primary"
+        >
+          Promo Title
+        </div>
+        <span
+          class="primary primary-medium"
+        >
+          Promo Subtitle
+        </span>
+      </div>
+      <div
+        class="promo-main-block-mobile__custom-addon"
+      />
+      <div
+        class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_horizontal"
+        data-test-id="promo-main-block-buttons-group"
+      >
+        <button
+          class="component primary size-56 hug size-56 component primary component primary promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_horizontal"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Primary
+          </span>
+        </button>
+        <button
+          class="component secondary size-56 hug size-56 component secondary component secondary"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Secondary
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PromoMainBlock should render compact version 1`] = `
+<div>
+  <div
+    class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePromo backgroundPlatePrimary backgroundPlateWhite backgroundPlateOuter backgroundPlateDesktopPromoOuter backgroundPlateDesktop promo-main-block-destkop__wrapper promo-main-block-destkop__wrapper_view_page promo-main-block-destkop__wrapper_compact"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-destkop__content promo-main-block-destkop__content_view_page"
+    >
+      <div
+        class="promo-main-block-destkop__content-wrapper promo-main-block-destkop__content-wrapper_view_page promo-main-block-destkop__content-wrapper_compact"
+      >
+        <div>
+          <div>
+            <div
+              class="component component promo-main-block-text promo-main-block-text_padding_desktop promo-main-block-text_compact medium primary"
+            >
+              Promo Title
+            </div>
+            <span
+              class="primary primary-medium"
+            >
+              Promo Subtitle
+            </span>
+          </div>
+        </div>
+        <div
+          class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_horizontal"
+          data-test-id="promo-main-block-buttons-group"
+        >
+          <button
+            class="component primary size-48 hug size-48 component primary component primary promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_horizontal"
+            type="button"
+          >
+            <span
+              class="label stretchText"
+            >
+              Primary
+            </span>
+          </button>
+          <button
+            class="component secondary size-48 hug size-48 component secondary component secondary"
+            type="button"
+          >
+            <span
+              class="label stretchText"
+            >
+              Secondary
+            </span>
+          </button>
+        </div>
+      </div>
+      <div
+        class="promo-main-block-destkop__image-wrapper promo-main-block-destkop__image-wrapper_view_page promo-main-block-destkop__image-wrapper_compact"
+      >
+        <div
+          class="promo-main-block-destkop__image-container promo-main-block-destkop__image-container_view_page promo-main-block-destkop__image-container_compact"
+        >
+          <img
+            alt="Test Image"
+            src="/test-image.jpg"
+          />
+        </div>
+      </div>
+    </div>
+    <div
+      class="promo-main-block-destkop__blur promo-main-block-destkop__blur_compact"
+      data-test-id="promo-main-block-blur"
+    />
+  </div>
+</div>
+`;
+
+exports[`PromoMainBlock should render customAddon content 1`] = `
+<div>
+  <div
+    class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePromo backgroundPlateSecondary backgroundPlateWhite backgroundPlateOuter backgroundPlateMobilePromoOuter backgroundPlateMobile promo-main-block-mobile"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-mobile__image-wrapper"
+    >
+      <div
+        class="promo-main-block-mobile__image-container"
+      >
+        <img
+          alt="Test Image"
+          src="/test-image.jpg"
+        />
+      </div>
+    </div>
+    <div
+      class="promo-main-block-mobile__content-wrapper"
+    >
+      <div>
+        <div
+          class="component component promo-main-block-text promo-main-block-text_padding_mobile large primary"
+        >
+          Promo Title
+        </div>
+        <span
+          class="primary primary-medium"
+        >
+          Promo Subtitle
+        </span>
+      </div>
+      <div
+        class="promo-main-block-mobile__custom-addon"
+      >
+        <div
+          data-test-id="custom-addon"
+        >
+          Custom Content
+        </div>
+      </div>
+      <div
+        class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_horizontal"
+        data-test-id="promo-main-block-buttons-group"
+      >
+        <button
+          class="component primary size-56 hug size-56 component primary component primary promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_horizontal"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Primary
+          </span>
+        </button>
+        <button
+          class="component secondary size-56 hug size-56 component secondary component secondary"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Secondary
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PromoMainBlock should render modal view with blur effect 1`] = `
+<div>
+  <div
+    class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePromo backgroundPlateSecondary backgroundPlateWhite backgroundPlateOuter backgroundPlateDesktopPromoOuter backgroundPlateDesktop promo-main-block-destkop__wrapper promo-main-block-destkop__wrapper_view_modal"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-destkop__content promo-main-block-destkop__content_view_modal"
+    >
+      <div
+        class="promo-main-block-destkop__content-wrapper promo-main-block-destkop__content-wrapper_view_modal"
+      >
+        <div>
+          <div>
+            <div
+              class="component component promo-main-block-text promo-main-block-text_padding_desktop large primary"
+            >
+              Promo Title
+            </div>
+            <span
+              class="primary primary-medium"
+            >
+              Promo Subtitle
+            </span>
+          </div>
+        </div>
+        <div
+          class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_horizontal promo-main-block-buttons-group_modal-view"
+          data-test-id="promo-main-block-buttons-group"
+        >
+          <button
+            class="component primary size-56 hug size-56 component primary component primary promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_horizontal"
+            type="button"
+          >
+            <span
+              class="label stretchText"
+            >
+              Primary
+            </span>
+          </button>
+          <button
+            class="component secondary size-56 hug size-56 component secondary component secondary"
+            type="button"
+          >
+            <span
+              class="label stretchText"
+            >
+              Secondary
+            </span>
+          </button>
+        </div>
+      </div>
+      <div
+        class="promo-main-block-destkop__image-wrapper promo-main-block-destkop__image-wrapper_view_modal"
+      >
+        <div
+          class="promo-main-block-destkop__image-container promo-main-block-destkop__image-container_view_modal"
+        >
+          <img
+            alt="Test Image"
+            src="/test-image.jpg"
+          />
+        </div>
+      </div>
+      <div
+        class="promo-main-block-destkop__blur promo-main-block-destkop__blur_view_modal"
+        data-test-id="promo-main-block-blur"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PromoMainBlock should use vertical buttons layout 1`] = `
+<div>
+  <div
+    class="backgroundPlate backgroundPlateWithoutBorder backgroundPlateWithoutError backgroundPlatePromo backgroundPlateSecondary backgroundPlateWhite backgroundPlateOuter backgroundPlateMobilePromoOuter backgroundPlateMobile promo-main-block-mobile"
+    data-test-id="promo-main-block"
+  >
+    <div
+      class="promo-main-block-mobile__image-wrapper"
+    >
+      <div
+        class="promo-main-block-mobile__image-container"
+      >
+        <img
+          alt="Test Image"
+          src="/test-image.jpg"
+        />
+      </div>
+    </div>
+    <div
+      class="promo-main-block-mobile__content-wrapper"
+    >
+      <div>
+        <div
+          class="component component promo-main-block-text promo-main-block-text_padding_mobile large primary"
+        >
+          Promo Title
+        </div>
+        <span
+          class="primary primary-medium"
+        >
+          Promo Subtitle
+        </span>
+      </div>
+      <div
+        class="promo-main-block-mobile__custom-addon"
+      />
+      <div
+        class="promo-main-block-buttons-group promo-main-block-buttons-group_layout_vertical"
+        data-test-id="promo-main-block-buttons-group"
+      >
+        <button
+          class="component primary size-56 hug size-56 component primary component primary block promo-main-block-buttons-group__primary promo-main-block-buttons-group__primary_margin_vertical"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Button
+          </span>
+        </button>
+        <button
+          class="component secondary size-56 hug size-56 component secondary component secondary block"
+          type="button"
+        >
+          <span
+            class="label stretchText"
+          >
+            Secondary
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,144 @@
+@import '@alfalab/core-components/vars/bundle/corp.css';
+
+.benefit-card {
+    display: flex;
+    gap: var(--gap-24);
+    height: 100%;
+    overflow: hidden;
+
+    &_mobile {
+        gap: var(--gap-16);
+    }
+
+    &_spaced {
+        justify-content: space-between;
+    }
+
+    &_compact-view {
+        gap: var(--gap-20);
+    }
+
+    &_mobile&_compact-view {
+        gap: var(--gap-16);
+    }
+
+    &_orientation {
+        &_horizontal {
+            flex-direction: row;
+        }
+
+        &_vertical {
+            flex-direction: column-reverse;
+        }
+    }
+
+    &_space-between {
+        justify-content: space-between;
+    }
+
+    &__text {
+        display: flex;
+        flex-direction: column;
+        gap: var(--gap-8);
+
+        &_mobile {
+            gap: var(--gap-4);
+        }
+    }
+
+    &__text-block {
+        display: flex;
+    }
+
+    &__addon-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: var(--gap-4);
+    }
+
+    &__content {
+        &_aling {
+            &_start {
+                align-self: flex-start;
+            }
+
+            &_center {
+                align-self: center;
+            }
+        }
+
+        &_flex {
+            flex: 0;
+        }
+    }
+
+    &__graphic-wrapper {
+        &_graphic-position {
+            &_right {
+                order: 2;
+            }
+        }
+
+        &_align-end {
+            align-self: flex-end;
+        }
+
+        &_flex {
+            flex: 1;
+        }
+
+        &_image {
+            overflow: hidden;
+            position: relative;
+
+            img {
+                object-fit: cover;
+                object-position: center;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+            }
+        }
+
+        &_graphic-type {
+            &_image {
+                width: 64px;
+                height: 64px;
+                min-height: 64px;
+
+                img {
+                    width: 88px;
+                    height: 88px;
+                }
+            }
+
+            &_small-image {
+                width: 48px;
+                height: 48px;
+                min-height: 48px;
+
+                img {
+                    width: 66px;
+                    height: 66px;
+                }
+            }
+
+            &_icon {
+                width: 32px;
+                height: 32px;
+                min-height: 32px;
+            }
+
+            &_small-icon {
+                width: 24px;
+                height: 24px;
+            }
+        }
+    }
+
+    &__bottom-addon {
+        margin-top: var(--gap-16);
+    }
+}

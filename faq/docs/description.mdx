@@ -1,0 +1,93 @@
+## Анатомия и поведение
+
+Компонент использует в себе группу из компонентов Accordion.
+
+```jsx live
+<div data-test-id='main'>
+    {React.createElement(() => {
+        const [showBorders, setShowBorders] = React.useState(true);
+
+        const handleSwitchClick = () => {
+            setShowBorders((prev) => !prev);
+        };
+
+        const items = [
+            {
+                id: 'qa1',
+                question: 'Зачем нужен FAQ?',
+                answer: 'FAQ (от англ. «Frequently Asked Questions») используется для быстрого предоставления ответов на часто задаваемые вопросы пользователей без необходимости обращаться в службу поддержки или тратить время на поиск информации самостоятельно.',
+            },
+            {
+                id: 'qa2',
+                question: 'Когда нужно использовать FAQ?',
+                answer: 'FAQ лучше всего использовать, когда пользователи сталкиваются с повторяющимися вопросами или потенциальными затруднениями, и нужно быстро предоставить им ответы',
+            },
+            {
+                id: 'qa3',
+                question: 'Как FAQ может влиять на SEO оптимизацию?',
+                answer: 'FAQ оказывает положительное влияние на SEO, оптимизируя контент на странице, вы привлекаете больше органического трафика. Так же быстрые и точные ответы на вопросы удерживают пользователей на сайте, улучшая поведенческие метрики.',
+            },
+        ];
+
+        return (
+            <React.Fragment>
+                <FAQ hideBorders={!showBorders} items={items} />
+                <Gap size={20} />
+                <Switch
+                    block={true}
+                    checked={showBorders}
+                    label='Border'
+                    onChange={handleSwitchClick}
+                />
+            </React.Fragment>
+        );
+    })}
+</div>
+```
+
+## Promo
+
+Вид компонента, который применяется исключительно на промо-страницах
+
+```jsx live
+<div data-test-id='main'>
+    {React.createElement(() => {
+        const items = [
+            {
+                id: 'qa1',
+                question: 'Зачем нужен FAQ?',
+                answer: 'FAQ (от англ. «Frequently Asked Questions») используется для быстрого предоставления ответов на часто задаваемые вопросы пользователей без необходимости обращаться в службу поддержки или тратить время на поиск информации самостоятельно.',
+            },
+            {
+                id: 'qa2',
+                question: 'Когда нужно использовать FAQ?',
+                answer: 'FAQ лучше всего использовать, когда пользователи сталкиваются с повторяющимися вопросами или потенциальными затруднениями, и нужно быстро предоставить им ответы',
+            },
+            {
+                id: 'qa3',
+                question: 'Как FAQ может влиять на SEO оптимизацию?',
+                answer: 'FAQ оказывает положительное влияние на SEO, оптимизируя контент на странице, вы привлекаете больше органического трафика. Так же быстрые и точные ответы на вопросы удерживают пользователей на сайте, улучшая поведенческие метрики.',
+            },
+        ];
+
+        const isDesktop = useIsDesktop(768);
+        const BACKGROUND_COLOR = isDesktop ? '#F3F4F5' : '#FFFFFF';
+
+        return (
+            <React.Fragment>
+                <div
+                    data-test-id='outer-main'
+                    style={{
+                        background: BACKGROUND_COLOR,
+                        padding: 20,
+                        margin: '-20px',
+                        boxSizing: 'border-box',
+                    }}
+                >
+                    <FAQ items={items} promo={true} />
+                </div>
+            </React.Fragment>
+        );
+    })}
+</div>
+```
